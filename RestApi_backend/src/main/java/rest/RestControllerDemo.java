@@ -9,7 +9,7 @@ import org.springframework.web.bind.annotation.RestController;
 @RequestMapping("/api")
 public class RestControllerDemo {
 
-    @GetMapping("/api/url")
+    @GetMapping("/urls")
     public String showUrl()
     {
         return "Url";
